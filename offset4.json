@@ -1,6 +1,6 @@
 {
   "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Every key must be present or the loader fails.",
-  "_count": 343,
+  "_count": 344,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
   "gmodel.battle_model": "0x10",
@@ -135,6 +135,7 @@
   "char_cfg.cargo_speed": "0x98",
   "char_cfg.forward_speed_min_cos": "0xB0",
   "char_cfg.side_speed_min_cos": "0xB4",
+  "phys_cfg.ground_surface_min_cos": "0x30",
   "phys_cfg.forward_movement_constraint_angle": "0x4C",
   "phys_cfg.sprint_yaw_cos": "0xA0",
   "ctrl.config": "0x50",
