@@ -335,5 +335,10 @@
   "susp_override.stiffness": "0x40",
   "susp_override.damper_compression": "0x48",
   "susp_override.damper_rebound": "0x50",
-  "susp_override.wheel_radius": "0x58"
+  "susp_override.wheel_radius": "0x58",
+  "car.linear_velocity": "0xC8",
+  "car.angular_velocity": "0xD0",
+  "velmodel.data": "0x10",
+  "car.sleep": "0x108",
+  "sleep.counter": "0x10"
 }
