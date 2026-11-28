@@ -1,6 +1,6 @@
 {
   "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Unknown keys ignored; missing keys keep the built-in default.",
-  "_count": 342,
+  "_count": 345,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
   "gmodel.battle_model": "0x10",
@@ -343,5 +343,8 @@
   "rbody.sleep_counter": "0x8",
   "rbody.position": "0x30",
   "rbody.linear_velocity": "0x74",
-  "rbody.angular_velocity": "0x80"
+  "rbody.angular_velocity": "0x80",
+  "bmodel.battle_input": "0x50",
+  "binput.force_send": "0x31",
+  "binput.car_horn": "0xDA"
 }
