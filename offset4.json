@@ -1,6 +1,6 @@
 {
   "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Every key must be present or the loader fails.",
-  "_count": 363,
+  "_count": 364,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
   "game.game_model_alt": "0xD0",
@@ -87,6 +87,7 @@
   "common.vehicle_entity_id": "0xF0",
   "common.bribe_coins": "0x218",
   "common.item_action_cast": "0xD0",
+  "knockout.end_ts": "0x10",
   "knockout.phase": "0x18",
   "look_input.model": "0xB0",
   "look_input.x": "0x10",
