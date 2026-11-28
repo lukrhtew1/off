@@ -324,5 +324,16 @@
   "shot_record.contact_normal": "0x24",
   "shot_record.shot_dir": "0x30",
   "shot_record.hit_type": "0x3C",
-  "shot_record.distance_check": "0x41"
+  "shot_record.distance_check": "0x41",
+  "car.suspension_settings": "0x80",
+  "veh_settings.override_model": "0x18",
+  "veh_override.data": "0x10",
+  "susp_override.enabled": "0x20",
+  "susp_override.rest_length": "0x28",
+  "susp_override.upper_limit": "0x30",
+  "susp_override.lower_limit": "0x38",
+  "susp_override.stiffness": "0x40",
+  "susp_override.damper_compression": "0x48",
+  "susp_override.damper_rebound": "0x50",
+  "susp_override.wheel_radius": "0x58"
 }
