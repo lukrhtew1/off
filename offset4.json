@@ -1,6 +1,6 @@
 {
   "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Unknown keys ignored; missing keys keep the built-in default.",
-  "_count": 348,
+  "_count": 354,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
   "gmodel.battle_model": "0x10",
@@ -350,5 +350,12 @@
   "binput.use_entity_cmd": "0x88",
   "binput.use_entity_id": "0x90",
   "binput.interact": "0xD9",
-  "use_cmd.check_interact": "0x20"
+  "use_cmd.check_interact": "0x20",
+  "binput.rollback_value": "0x28",
+  "binput.rollback_changed": "0x33",
+  "binput.shot_player_time": "0x3C",
+  "binput.shot_sim_time": "0x40",
+  "priv.index_rollback": "0x40",
+  "priv.sprint_cooldown_ts": "0x58",
+  "priv.aim_cooldown_ts": "0x80"
 }
