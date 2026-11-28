@@ -1,5 +1,5 @@
 {
-  "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Every key must be present or the loader fail.",
+  "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Every key must be present or the loader.",
   "_count": 346,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
