@@ -1,6 +1,6 @@
 {
   "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Every key must be present or the loader fails.",
-  "_count": 380,
+  "_count": 381,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
   "game.game_model_alt": "0xD0",
@@ -191,6 +191,7 @@
   "speed.stand_back": "0x20",
   "gmodels.klass_slot_rva": "0x81B8870",
   "gmodels.il2cpp_static_fields": "0xB8",
+  "gmodels.il2cpp_class_name": "0x10",
   "gmodels.references": "0x0",
   "gmodels.computed_references": "0x8",
   "crefs.weapon_config": "0x70",
