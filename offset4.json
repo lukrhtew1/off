@@ -1,6 +1,6 @@
 {
   "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Every key must be present or the loader fails.",
-  "_count": 409,
+  "_count": 410,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
   "game.game_model_alt": "0xD0",
@@ -116,7 +116,7 @@
   "shot_result.tick": "0x20",
   "shot_result.count": "0x28",
   "shot_record.stride": "0x44",
-  "shot_record.has_contact": "0x00",
+  "shot_record.has_contact": "0x0",
   "shot_record.contact_pos": "0x18",
   "shot_record.contact_normal": "0x24",
   "shot_record.shot_dir": "0x30",
@@ -144,7 +144,7 @@
   "go_comps.array": "0x20",
   "go_comps.count": "0x30",
   "go_comps.stride": "0x10",
-  "go_comps.entry_native": "0x08",
+  "go_comps.entry_native": "0x8",
   "cstate.raw_position": "0x4C",
   "cstate.raw_orientation": "0x58",
   "cstate.pos_correction": "0x78",
@@ -258,6 +258,7 @@
   "entities_updater.battle_entities": "0x18",
   "entities_updater.battle_model": "0x70",
   "entities_updater.character_entity_views": "0x110",
+  "entities_updater.location_screen_vm": "0xE0",
   "screen_manager.game_model": "0x18",
   "screen_manager.current_updater": "0x50",
   "battle_screen.updater": "0x18",
@@ -386,9 +387,9 @@
   "unity.rend_materials": "0x140",
   "unity.rend_mat_size": "0x150",
   "unity.rend_mat_capacity": "0x158",
-  "rva.grass_updater_klass": "0x81C6720",
   "rva.sky_controller_klass": "0x8252680",
   "sky.enable_skybox": "0x18",
+  "sky.enable_dynamic_sky": "0x28",
   "sky.skybox_rotation": "0x34",
   "sky.skybox_color": "0x48",
   "sky.skybox_lower_color": "0x58",
@@ -409,5 +410,5 @@
   "sky.enable_fog2": "0x2E0",
   "sky.fog_density2": "0x2E4",
   "sky_ctrl.settings": "0x20",
-  "grass_upd.sky_controller": "0x20"
+  "location_vm.sky_controller": "0x40"
 }
