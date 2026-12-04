@@ -1,5 +1,5 @@
 {
-  "_note": "Rob Run offsets. Auto-generated. Keys are struct.field. Hex. Every key must be present or the loader fails.",
+  "_note": "Rob Run offsets. Auto-generated. Keys are struct.field. Hex. Every key must be present or the loader.",
   "_count": 398,
   "game.updaters": "0x20",
   "game.game_model": "0xD8",
