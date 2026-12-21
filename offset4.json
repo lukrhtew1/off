@@ -1,6 +1,6 @@
 {
  "_note": "Rob Run offsets. Keys are struct.field. Hex or decimal. Every key must be present or the loader fails.",
- "_count": 398,
+ "_count": 417,
  "game.updaters": "0x20",
  "game.game_model": "0xE0",
  "gmodel.battle_model": "0x10",
@@ -398,5 +398,24 @@
  "sky.enable_fog2": "0x2F0",
  "sky.fog_density2": "0x2F4",
  "sky_ctrl.settings": "0x20",
- "location_vm.sky_controller": "0x40"
+ "location_vm.sky_controller": "0x40",
+ "hull.stride": "0x60",
+ "hull.faces": "0x8",
+ "hull.planes": "0x40",
+ "hull.count": "0x48",
+ "rva.game_object_manager": "0x2277BB8",
+ "gom.node_next": "0x8",
+ "gom.node_object": "0x10",
+ "native.handle": "0x18",
+ "native.managed": "0x28",
+ "managed.game": "0x28",
+ "transform.world_pos_x": "0x10",
+ "transform.world_pos_y": "0x14",
+ "transform.world_pos_z": "0x18",
+ "dead_model.flag": "0x18",
+ "bentities.slots": "0x80",
+ "slots.dict": "0x10",
+ "slot_data.ptr": "0x10",
+ "static_shapes.base": "0x10",
+ "static_shapes.stride": "0x8"
 }
