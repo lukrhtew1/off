@@ -250,7 +250,7 @@
  "rva.ts_sentinel_klass": "0x746C1E8",
  "rva.quick_slot_klass": "0x7485220",
  "rva.item_action_klass": "0x7454588",
- "battle.view": "0x10",
+ "battle.view": "0x90",
  "battle.battle_entities_updater": "0x360",
  "battle.battle_model": "0x348",
  "battle.battle_camera_updater": "0x128",
