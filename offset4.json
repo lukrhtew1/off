@@ -9,6 +9,7 @@
  "bmodel.observer_input": "0x450",
  "bmodel.battle_input": "0x50",
  "bmodel.camera_model": "0x360",
+ "bmodel.world_entities": "0x528",
  "binput.move_x": "0x10",
  "binput.move_y": "0x14",
  "binput.force_send": "0x31",
