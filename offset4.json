@@ -164,7 +164,7 @@
  "rot_input.yaw": "0x10",
  "rot_input.pitch": "0x24",
  "rot_input.roll": "0x28",
- "rot_input.rotation": "0x3C",
+ "rot_input.rotation": "0x2C",
  "rot_input.look_x": "0x2C",
  "rot_input.look_y": "0x30",
  "vel.x": "0x10",
