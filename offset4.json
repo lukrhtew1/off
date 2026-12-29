@@ -400,6 +400,6 @@
   "sky.enable_fog2": "0x2F0",
   "sky.fog_density2": "0x2F4",
   "sky_ctrl.settings": "0x20",
-  "location_vm.sky_controller": "0x58",
+  "location_vm.sky_controller": "0x10",
   "entities_updater.physics_scene_model": "0x150"
 }
